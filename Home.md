@@ -1,5 +1,6 @@
 # 埋込用ArudinoUno互換機　BARONDUINO Wiki  
-<img src = "https://user-images.githubusercontent.com/19830611/72323138-56d16780-36eb-11ea-8dac-087b128b5be9.png">  
+<img src = "https://user-images.githubusercontent.com/19830611/72323138-56d16780-36eb-11ea-8dac-087b128b5be9.png"> 
+ 
 ![BARONDUINO_R2_with_ArduinoUno](https://user-images.githubusercontent.com/19830611/72349734-6d45e600-3720-11ea-84a4-121a2aa24e26.jpg)
 
 ## [BARONDUINO(R2)の初期型BARONDUINOとの差分](https://github.com/ymmtynk/BARONDUINO/wiki/BARONDUINO(R2)%E3%81%AE%E5%88%9D%E6%9C%9F%E5%9E%8BBARONDUINO%E3%81%A8%E3%81%AE%E5%B7%AE%E5%88%86)  
