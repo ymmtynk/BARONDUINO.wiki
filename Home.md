@@ -9,3 +9,6 @@
   
 ## 3. [BARONDUINO(R2)の初期型BARONDUINOとの差分](https://github.com/ymmtynk/BARONDUINO/wiki/3.-BARONDUINO(R2)%E3%81%AE%E5%88%9D%E6%9C%9F%E5%9E%8BBARONDUINO%E3%81%A8%E3%81%AE%E5%B7%AE%E5%88%86)  
   
+## 4. BARONDUINOの購入方法
+　スイッチサイエンスマーケットプレイスで販売してます。  
+  →[埋込用ArduinoUno互換機　BARONDUINO　　\1,584-](https://www.switch-science.com/catalog/5931/)
